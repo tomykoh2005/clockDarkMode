@@ -1,4 +1,4 @@
-# clockDarkMode
+# clockDarkMode (yellow Gradation)
 
 Frameless desktop clock, weather & BBC news overlay widget for Windows.
 
