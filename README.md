@@ -1,2 +1,21 @@
 # clockDarkMode
-Frameless desktop clock, weather &amp; BBC news overlay widget in PyQt6 with animated gradients and directional SFX. Desktop clock, weather, and news dashboard widget built with PyQt6 and Pillow. PyQt6 기반 바탕화면 시계·날씨·BBC 뉴스 오버레이 위젯 (그라데이션 애니메이션 및 방향별 효과음 지원). 심플한 바탕화면 고정형 시계, 날씨, 뉴스 대시보드 위젯
+
+Frameless desktop clock, weather & BBC news overlay widget built with **PyQt6** and **Pillow**.
+
+## Features
+
+| Feature | Description |
+| :--- | :--- |
+| **Desktop Overlay** | Frameless, translucent widget pinned to the desktop |
+| **Animated Gradient** | Smooth spotty gradient motion with transition pause/resume |
+| **Directional SFX** | Separate MP3 sound effects for next/prev title and body transitions |
+| **Single-File Build** | Bundles `Font` and `SFX` resources into a standalone `.exe` via PyInstaller |
+
+## Preview
+
+![clockDarkMode Preview](screenshot.png)
+
+## Build (PyInstaller)
+
+```bash
+pyinstaller --noconfirm --clean --onefile --windowed --collect-all PyQt6 --add-data "Font;Font" --add-data "SFX;SFX" ClockDarkMode.py
